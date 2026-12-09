@@ -1,0 +1,92 @@
+project:
+  type: book
+  output-dir: _book
+
+book:
+  title: "Математик анализ. I дэвтэр"
+  subtitle: "В. А. Зорич — Математический анализ. Часть I (9 дахь хэвлэл, 2019)"
+  author: "В. А. Зорич (V. A. Zorich)"
+  date: "2026-12-08"
+  chapters:
+    - index.qmd
+    - prefaces.qmd
+    - part: "I бүлэг. Ерөнхий математик ойлголт ба тэмдэглэгээнүүд"
+      chapters:
+        - ch01-s01.qmd
+        - ch01-s02.qmd
+        - ch01-s03.qmd
+        - ch01-s04.qmd
+    - part: "II бүлэг. Бодит тоонууд"
+      chapters:
+        - ch02-s01.qmd
+        - ch02-s02.qmd
+        - ch02-s03.qmd
+        - ch02-s04.qmd
+    - part: "III бүлэг. Хязгаар"
+      chapters:
+        - ch03-s01.qmd
+        - ch03-s02.qmd
+    - part: "IV бүлэг. Тасралтгүй функцүүд"
+      chapters:
+        - ch04-s01.qmd
+        - ch04-s02.qmd
+    - part: "V бүлэг. Дифференциал тоолол"
+      chapters:
+        - ch05-s01.qmd
+        - ch05-s02.qmd
+        - ch05-s03.qmd
+        - ch05-s04.qmd
+        - ch05-s05.qmd
+        - ch05-s06.qmd
+        - ch05-s07.qmd
+    - part: "VI бүлэг. Интеграл"
+      chapters:
+        - ch06-s01.qmd
+        - ch06-s02.qmd
+        - ch06-s03.qmd
+        - ch06-s04.qmd
+        - ch06-s05.qmd
+    - part: "VII бүлэг. Олон хувьсагчийн функц, түүний хязгаар ба тасралтгүй чанар"
+      chapters:
+        - ch07-s01.qmd
+        - ch07-s02.qmd
+    - part: "VIII бүлэг. Олон хувьсагчийн функцийн дифференциал тоолол"
+      chapters:
+        - ch08-s01.qmd
+        - ch08-s02.qmd
+        - ch08-s03.qmd
+        - ch08-s04.qmd
+        - ch08-s05.qmd
+        - ch08-s06.qmd
+        - ch08-s07.qmd
+    - part: "Шалгалтын асуултууд ба Хавсралтууд"
+      chapters:
+        - exam-questions.qmd
+        - app01-intro-lecture.qmd
+        - app02-numerical-methods.qmd
+        - app03-legendre.qmd
+        - app04-stieltjes-delta.qmd
+        - app05-euler-maclaurin.qmd
+        - app06-implicit-func.qmd
+        - references.qmd
+
+crossref:
+  fig-title: "Зураг"
+  tbl-title: "Хүснэгт"
+
+format:
+  html:
+    theme: cosmo
+    css: styles.css
+    toc: true
+    toc-depth: 3
+    number-sections: false
+    html-math-method: mathjax
+  pdf:
+    documentclass: scrreprt
+    pdf-engine: xelatex
+    mainfont: "Times New Roman"
+    sansfont: "Arial"
+    monofont: "Consolas"
+    toc: true
+    number-sections: false
