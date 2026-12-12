@@ -145,10 +145,15 @@ $$
 **Жишээ 7.** $x > 0$ үед
 
 $$
-\begin{tabular}{l}
-x^\alpha - \alpha x + \alpha - 1 \leqslant 0, &\qquad 0 < \alpha < 1 \text{ үед}, \tag{3} \\
-x^\alpha - \alpha x + \alpha - 1 \geqslant 0, &\qquad \alpha < 0 \text{ эсвэл } 1 < \alpha \text{ үед} \tag{4}
-\end{tabular}
+x^\alpha-\alpha x+\alpha-1\geqslant 0,
+\qquad 0<\alpha<1
+\tag{3}
+$$
+
+$$
+x^\alpha-\alpha x+\alpha-1\geqslant 0,
+\qquad \alpha<0 \text{ эсвэл } 1<\alpha
+\tag{4}
 $$
 
 болохыг харуулъя.
@@ -162,10 +167,17 @@ $\blacktriangleleft$ $f(x) = x^\alpha - \alpha x + \alpha - 1$ функцийг 
 **a. Юнгийн тэнцэтгэл бишүүд (Young's inequalities)[^2].** *Хэрэв $a > 0$ ба $b > 0$, харин $p, q$ тоонууд нь $p \neq 0, 1$, $q \neq 0, 1$ ба $\dfrac{1}{p} + \dfrac{1}{q} = 1$ байхаар авсан тоонууд бол*
 
 $$
-\begin{aligned}
-a^{1/p} b^{1/q} \leqslant \frac{1}{p}a + \frac{1}{q}b, &\qquad \text{хэрэв } p > 1, \tag{5} \\
-a^{1/p} b^{1/q} \geqslant \frac{1}{p}a + \frac{1}{q}b, &\qquad \text{хэрэв } p < 1 \tag{6}
-\end{aligned}
+a^{1/p}b^{1/q} \leqslant
+\frac{1}{p}a+\frac{1}{q}b,
+\qquad \text{хэрэв } p>1
+\tag{5}
+$$
+
+$$
+a^{1/p}b^{1/q} \geqslant
+\frac{1}{p}a+\frac{1}{q}b,
+\qquad \text{хэрэв } p<1
+\tag{6}
 $$
 
 *байна, түүнчлэн (5) ба (6)-д тэнцэтгэлийн тэмдэг зөвхөн $a = b$ үед л биелнэ.*
