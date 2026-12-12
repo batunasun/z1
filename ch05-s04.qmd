@@ -145,10 +145,10 @@ $$
 **Жишээ 7.** $x > 0$ үед
 
 $$
-\begin{aligned}
+\begin{tabular}{l}
 x^\alpha - \alpha x + \alpha - 1 \leqslant 0, &\qquad 0 < \alpha < 1 \text{ үед}, \tag{3} \\
 x^\alpha - \alpha x + \alpha - 1 \geqslant 0, &\qquad \alpha < 0 \text{ эсвэл } 1 < \alpha \text{ үед} \tag{4}
-\end{aligned}
+\end{tabular}
 $$
 
 болохыг харуулъя.
